@@ -1,0 +1,8 @@
+*
+!apps/
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+**/node_modules/
+**/dist/
+**/.env*

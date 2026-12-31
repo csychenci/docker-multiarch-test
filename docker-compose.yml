@@ -1,0 +1,16 @@
+x-build: &common
+  context: .
+  x-bake:
+    platforms: [linux/amd64, linux/arm64]
+
+services:
+  sandbox:
+    image: sandbox-test-web:local
+    build:
+      <<: *common
+      dockerfile: apps/sandbox/Dockerfile
+  server:
+    image: sandbox-test-server:local
+    build:
+      <<: *common
+      dockerfile: apps/server/Dockerfile
